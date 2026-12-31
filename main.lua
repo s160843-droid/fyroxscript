@@ -1,5 +1,3 @@
-([[local player = game:GetService("Players").LocalPlayer
-local UIS = game:GetService("UserInputService")
 
 local BG = Color3.fromRGB(22, 8, 12)
 local CARD = Color3.fromRGB(42, 15, 22)
@@ -284,4 +282,4 @@ history:GetPropertyChangedSignal("Text"):Connect(function()
 		table.insert(parts, n .. " " .. (counts[n] or 0))
 	end
 	stats.Text = total .. " rolls: " .. table.concat(parts, " | ")
-end)]])()
+end)
