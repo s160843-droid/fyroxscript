@@ -1,4 +1,4 @@
-this i should paste this there? loadstring([[local player = game:GetService("Players").LocalPlayer
+([[local player = game:GetService("Players").LocalPlayer
 local UIS = game:GetService("UserInputService")
 
 local BG = Color3.fromRGB(22, 8, 12)
